@@ -1,0 +1,16 @@
+{
+  "tag_name": "v1.3.0",
+  "html_url": "https://github.com/ruoruo43/guanyao-releases/releases/tag/v1.3.0",
+  "draft": false,
+  "prerelease": false,
+  "body": "观爻 1.3.0 · 软件内更新与解卦复核\n\n• 新增「设置 → 检查更新」。用户主动查询、下载，校验包名、版本、文件和安装证书之后，仍需系统确认。\n• 专业解卦加入本机逐日历与题期核对。日柱、旬空、题期等信息出现明确冲突时提示复核，保留原答，避免把错误的日期原文再次发送。\n• 加强用神、飞伏、暗动、化进退和回头生克等校验，可展开同类候选爻的不同观察日。\n• 保留原有本机卦例与解读。1.2.0 及更早版本请先手动覆盖安装一次，无需卸载。\n\nAndroid 8.0 及以上，请使用更新过的系统 WebView。下载下方 guanyao-1.3.0.apk。仅供传统文化学习和复盘，AI 回复可能有误。",
+  "assets": [
+    {
+      "name": "guanyao-1.3.0.apk",
+      "state": "uploaded",
+      "size": 10246018,
+      "digest": "sha256:fe5a14dc7c4636ef2b423e8813db143508fe4bc0ce0a395ef357c8d8e150eee4",
+      "browser_download_url": "https://github.com/ruoruo43/guanyao-releases/releases/download/v1.3.0/guanyao-1.3.0.apk"
+    }
+  ]
+}
