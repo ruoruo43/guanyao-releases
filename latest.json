@@ -1,16 +1,16 @@
 {
-  "tag_name": "v1.3.0",
-  "html_url": "https://github.com/ruoruo43/guanyao-releases/releases/tag/v1.3.0",
+  "tag_name": "v1.4.0",
+  "html_url": "https://github.com/ruoruo43/guanyao-releases/releases/tag/v1.4.0",
   "draft": false,
   "prerelease": false,
-  "body": "观爻 1.3.0 · 软件内更新与解卦复核\n\n• 新增「设置 → 检查更新」。用户主动查询、下载，校验包名、版本、文件和安装证书之后，仍需系统确认。\n• 专业解卦加入本机逐日历与题期核对。日柱、旬空、题期等信息出现明确冲突时提示复核，保留原答，避免把错误的日期原文再次发送。\n• 加强用神、飞伏、暗动、化进退和回头生克等校验，可展开同类候选爻的不同观察日。\n• 保留原有本机卦例与解读。1.2.0 及更早版本请先手动覆盖安装一次，无需卸载。\n\nAndroid 8.0 及以上，请使用更新过的系统 WebView。下载下方 guanyao-1.3.0.apk。仅供传统文化学习和复盘，AI 回复可能有误。",
+  "body": "观爻 1.4.0 · 丹鹤宣纸\n\n• 首页改为丹鹤朱日、墨竹和横排三枚铜钱。点「开始起卦」或摇动手机，逐爻从下向上成卦；投完后可回看六次正反面。\n• 左上角日期可改起卦时间。支持手动录入和时间起卦，推算过程可按需展开。\n• 重新排版卦象、专业盘、逐爻依据和本地断卦，精简首屏并保留完整判断条件。AI 长答可跳转到追问区。\n• 重绘桌面图标和排盘分享图，更新卦簿、易学、设置与原生确认框。保留已有卦例、对话、日历复核和软件内更新。\n\n已装 1.3.0 可直接在「设置 → 检查更新」升级，更早版本请手动覆盖安装。请不要先卸载或清除数据。",
   "assets": [
     {
-      "name": "guanyao-1.3.0.apk",
+      "name": "guanyao-1.4.0.apk",
       "state": "uploaded",
-      "size": 10246018,
-      "digest": "sha256:fe5a14dc7c4636ef2b423e8813db143508fe4bc0ce0a395ef357c8d8e150eee4",
-      "browser_download_url": "https://github.com/ruoruo43/guanyao-releases/releases/download/v1.3.0/guanyao-1.3.0.apk"
+      "size": 8832891,
+      "digest": "sha256:dd2a45a31d34708426e56f04445b3523ab7ce1bf8d570622d2d0f8d2347f2c16",
+      "browser_download_url": "https://github.com/ruoruo43/guanyao-releases/releases/download/v1.4.0/guanyao-1.4.0.apk"
     }
   ]
 }
