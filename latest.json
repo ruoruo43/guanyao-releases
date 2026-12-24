@@ -1,16 +1,16 @@
 {
-  "tag_name": "v1.5.0",
-  "html_url": "https://github.com/ruoruo43/guanyao-releases/releases/tag/v1.5.0",
+  "tag_name": "v1.5.1",
+  "html_url": "https://github.com/ruoruo43/guanyao-releases/releases/tag/v1.5.1",
   "draft": false,
   "prerelease": false,
-  "body": "观爻 1.5.0 · 精简版\n\n• 首次保存 DeepSeek 密钥即启用 AI。升级沿用原来的开关状态。\n• 点「开始解卦」或「发送追问」直接请求，按 DeepSeek 用量计费，不再弹出预览和付费确认。打开页面和切换解读深度不会发送请求。\n• 首问默认只发卦盘、时间、通用分析及日历。问事原文、背景和分类取用可按需勾选。复盘笔记不随附。\n• 精简断卦、追问和设置页。取用依据和推荐追问可以展开查看。再次选中当前对话会保留追问草稿。\n• 误点「重新起卦」后，可在下一次投钱前点「恢复上次」。\n\n1.3.0 及以上版本可在「设置 → 检查更新」中升级。更早版本请下载安装包覆盖安装。请勿卸载原应用或清除数据。\r\n",
+  "body": "观爻 1.5.1 · AI 解卦默认附上问事资料\n\n• 新解读默认勾选「问事原文」「背景」「分类与取用」。问事或背景为空时隐藏对应选项。\n• 点「开始解卦」前可以逐项取消。更改分类、补充背景或调整用神，会保留这次的选择。\n• 追问沿用本段对话的首问资料。复盘笔记、实际结果和其他卦例不随附。\n\n点「开始解卦」或「发送追问」时才发送给 DeepSeek，按用量计费。请直接覆盖安装，保留原应用。\r\n",
   "assets": [
     {
-      "name": "guanyao-1.5.0.apk",
+      "name": "guanyao-1.5.1.apk",
       "state": "uploaded",
       "size": 8828795,
-      "digest": "sha256:307507b9da639d591647f6f33fac7aff28e61a96580f108c06effcf1e3f49ed8",
-      "browser_download_url": "https://github.com/ruoruo43/guanyao-releases/releases/download/v1.5.0/guanyao-1.5.0.apk"
+      "digest": "sha256:f028d5b90b67d902fb4bda6fbcf8120ba6c66742bcaeb8674b49759b1bd97e7b",
+      "browser_download_url": "https://github.com/ruoruo43/guanyao-releases/releases/download/v1.5.1/guanyao-1.5.1.apk"
     }
   ]
 }
