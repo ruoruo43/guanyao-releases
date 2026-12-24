@@ -1,16 +1,16 @@
 {
-  "tag_name": "v1.4.0",
-  "html_url": "https://github.com/ruoruo43/guanyao-releases/releases/tag/v1.4.0",
+  "tag_name": "v1.5.0",
+  "html_url": "https://github.com/ruoruo43/guanyao-releases/releases/tag/v1.5.0",
   "draft": false,
   "prerelease": false,
-  "body": "观爻 1.4.0 · 丹鹤宣纸\n\n• 首页改为丹鹤朱日、墨竹和横排三枚铜钱。点「开始起卦」或摇动手机，逐爻从下向上成卦；投完后可回看六次正反面。\n• 左上角日期可改起卦时间。支持手动录入和时间起卦，推算过程可按需展开。\n• 重新排版卦象、专业盘、逐爻依据和本地断卦，精简首屏并保留完整判断条件。AI 长答可跳转到追问区。\n• 重绘桌面图标和排盘分享图，更新卦簿、易学、设置与原生确认框。保留已有卦例、对话、日历复核和软件内更新。\n\n已装 1.3.0 可直接在「设置 → 检查更新」升级，更早版本请手动覆盖安装。请不要先卸载或清除数据。",
+  "body": "观爻 1.5.0 · 精简版\n\n• 首次保存 DeepSeek 密钥即启用 AI。升级沿用原来的开关状态。\n• 点「开始解卦」或「发送追问」直接请求，按 DeepSeek 用量计费，不再弹出预览和付费确认。打开页面和切换解读深度不会发送请求。\n• 首问默认只发卦盘、时间、通用分析及日历。问事原文、背景和分类取用可按需勾选。复盘笔记不随附。\n• 精简断卦、追问和设置页。取用依据和推荐追问可以展开查看。再次选中当前对话会保留追问草稿。\n• 误点「重新起卦」后，可在下一次投钱前点「恢复上次」。\n\n1.3.0 及以上版本可在「设置 → 检查更新」中升级。更早版本请下载安装包覆盖安装。请勿卸载原应用或清除数据。\r\n",
   "assets": [
     {
-      "name": "guanyao-1.4.0.apk",
+      "name": "guanyao-1.5.0.apk",
       "state": "uploaded",
-      "size": 8832891,
-      "digest": "sha256:dd2a45a31d34708426e56f04445b3523ab7ce1bf8d570622d2d0f8d2347f2c16",
-      "browser_download_url": "https://github.com/ruoruo43/guanyao-releases/releases/download/v1.4.0/guanyao-1.4.0.apk"
+      "size": 8828795,
+      "digest": "sha256:307507b9da639d591647f6f33fac7aff28e61a96580f108c06effcf1e3f49ed8",
+      "browser_download_url": "https://github.com/ruoruo43/guanyao-releases/releases/download/v1.5.0/guanyao-1.5.0.apk"
     }
   ]
 }
